@@ -1,6 +1,3 @@
-Absolutely. The key correction is: the README below is raw Markdown, and the badge lines are outside code fences, so GitHub will render them as the colorful stack labels shown in your screenshot.
-
-Copy everything below directly into README.md:
 
 # WeenAIthDev
 <div align="center">
