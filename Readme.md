@@ -151,15 +151,15 @@ I enjoy taking an idea from a prototype and turning it into a working backend sy
 
 ### Current Engineering Focus
 
-- Backend development
-- API development
-- AI integration
-- Machine learning
-- PostgreSQL
-- Automation
-- Docker
-- DevOps
-- Open-source contributions
+Backend development
+API development
+AI integration
+Machine learning
+PostgreSQL
+Automation
+Docker
+DevOps
+Open-source contributions
 
 ---
 
@@ -167,64 +167,64 @@ I enjoy taking an idea from a prototype and turning it into a working backend sy
 
 ## Backend Engineering
 
-- Python
-- FastAPI
-- REST API design
-- Pydantic
-- SQLAlchemy
-- PostgreSQL
-- Database design
-- Authentication
-- API testing
-- Error handling
-- Async programming
+Python
+FastAPI
+REST API design
+Pydantic
+SQLAlchemy
+PostgreSQL
+Database design
+Authentication
+API testing
+Error handling
+Async programming
 
 ## AI
 
-- LLM APIs
-- Prompt engineering
-- Structured outputs
-- RAG
-- Embeddings
-- Vector search
-- AI + backend integration
-- AI-powered automation
+LLM APIs
+Prompt engineering
+Structured outputs
+RAG
+Embeddings
+Vector search
+AI + backend integration
+AI-powered automation
 
 ## Machine Learning
 
-- Pandas
-- NumPy
-- Data preprocessing
-- Feature engineering
-- Scikit-learn
-- Model training
-- Model evaluation
-- Pipelines
-- Model persistence
-- Model serving
+Pandas
+NumPy
+Data preprocessing
+Feature engineering
+Scikit-learn
+Model training
+Model evaluation
+Pipelines
+Model persistence
+Model serving
 
 ## DevOps
 
-- Linux
-- Docker
-- Docker Compose
-- Git
-- GitHub Actions
-- CI/CD
-- Environment configuration
-- Deployment
-- Logging
-- Monitoring
+Linux
+Docker
+Docker Compose
+Git
+GitHub Actions
+CI/CD
+Environment configuration
+Deployment
+Logging
+Monitoring
 
 ## Automation
 
-- Background jobs
-- Scheduled tasks
-- Webhooks
-- External APIs
-- Workers
-- Automated workflows
-- AI-powered workflows
+Background jobs
+Scheduled tasks
+Webhooks
+External APIs
+Workers
+Automated workflows
+AI-powered workflows
 
 ---
 
@@ -277,16 +277,16 @@ The goal of the project was to take data-analysis logic and turn it into a reusa
 
 ### ✨ Features
 
-- FastAPI REST endpoints
-- Pydantic validation
-- Structured data input
-- Data aggregation
-- Dynamic doughnut-chart generation
-- Matplotlib visualization
-- Image generation
-- Cloudinary integration
-- OpenAPI / Swagger documentation
-- Deployed API
+FastAPI REST endpoints
+Pydantic validation
+Structured data input
+Data aggregation
+Dynamic doughnut-chart generation
+Matplotlib visualization
+Image generation
+Cloudinary integration
+OpenAPI / Swagger documentation
+Deployed API
 
 ### 📊 Example Dataset
 
@@ -334,17 +334,17 @@ API Response
 
 ### 📚 What I Practiced
 
-- FastAPI endpoint design
-- Request/response validation
-- Backend architecture
-- Data processing
-- Aggregation
-- Programmatic visualization
-- Image handling
-- External API integration
-- API debugging
-- Deployment
-- OpenAPI documentation
+FastAPI endpoint design
+Request/response validation
+Backend architecture
+Data processing
+Aggregation
+Programmatic visualization
+Image handling
+External API integration
+API debugging
+Deployment
+OpenAPI documentation
 
 ### 🎯 Main Takeaway
 
@@ -394,17 +394,17 @@ Prediction
 
 ### Focus Areas
 
-- Exploratory data analysis
-- Data cleaning
-- Missing-value handling
-- Feature engineering
-- Categorical preprocessing
-- Train/test splitting
-- Model training
-- Model evaluation
-- Scikit-learn pipelines
-- Model persistence
-- Prediction
+Exploratory data analysis
+Data cleaning
+Missing-value handling
+Feature engineering
+Categorical preprocessing
+Train/test splitting
+Model training
+Model evaluation
+Scikit-learn pipelines
+Model persistence
+Prediction
 
 ### 🚀 Next Engineering Step
 
@@ -440,15 +440,15 @@ A backend API for managing expense records while practicing production-style API
 
 ### ✨ Features
 
-- Create expenses
-- Retrieve expenses
-- Update expenses
-- Delete expenses
-- Request validation
-- PostgreSQL persistence
-- Error handling
-- HTTP status codes
-- Partial updates
+Create expenses
+Retrieve expenses
+Update expenses
+Delete expenses
+Request validation
+PostgreSQL persistence
+Error handling
+HTTP status codes
+Partial updates
 
 ### 🏗️ Architecture
 
@@ -477,15 +477,15 @@ PostgreSQL
 
 ### 📚 Concepts Practiced
 
-- CRUD APIs
-- Database sessions
-- Pydantic models
-- SQLAlchemy
-- PostgreSQL
-- HTTP exceptions
-- Partial-update schemas
-- API design
-- Database interaction
+CRUD APIs
+Database sessions
+Pydantic models
+SQLAlchemy
+PostgreSQL
+HTTP exceptions
+Partial-update schemas
+API design
+Database interaction
 
 ---
 
@@ -520,16 +520,16 @@ The project strengthened the database fundamentals required for backend developm
 
 Practical data-analysis work covering:
 
-- Data cleaning
-- Missing-value analysis
-- GroupBy
-- MultiIndex
-- Aggregation
-- Exploratory data analysis
-- Scatter plots
-- Pie charts
-- Categorical visualization
-- Business-data analysis
+Data cleaning
+Missing-value analysis
+GroupBy
+MultiIndex
+Aggregation
+Exploratory data analysis
+Scatter plots
+Pie charts
+Categorical visualization
+Business-data analysis
 
 These skills provide the analytical foundation for machine learning and AI-powered backend systems.
 
@@ -653,14 +653,14 @@ I want to become capable of taking an idea through the complete engineering life
 
 Interested in:
 
-- Backend engineering
-- AI / ML applications
-- Developer tools
-- API development
-- Automation
-- Data-driven applications
-- Open-source projects
-- Practical product engineering
+Backend engineering
+AI / ML applications
+Developer tools
+API development
+Automation
+Data-driven applications
+Open-source projects
+Practical product engineering
 
 ---
 
