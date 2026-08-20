@@ -1,13 +1,18 @@
-WeenAIthDev
+Absolutely. The key correction is: the README below is raw Markdown, and the badge lines are outside code fences, so GitHub will render them as the colorful stack labels shown in your screenshot.
 
+Copy everything below directly into README.md:
+
+# WeenAIthDev
 <div align="center">
-■ ■ ■ ■   ■       ■   ■ ■ ■ ■   ■   ■       ■ ■ ■ ■
-■         ■       ■   ■         ■   ■       ■
-■ ■ ■     ■   ■   ■   ■ ■ ■     ■   ■       ■ ■ ■
-■         ■ ■   ■ ■   ■         ■   ■       ■
-■ ■ ■ ■   ■       ■   ■ ■ ■ ■   ■ ■ ■       ■ ■ ■ ■
+```text
+██╗    ██╗███████╗███████╗███╗   ██╗ █████╗ ██╗████████╗██╗  ██╗
+██║    ██║██╔════╝██╔════╝████╗  ██║██╔══██╗██║╚══██╔══╝██║  ██║
+██║ █╗ ██║█████╗  █████╗  ██╔██╗ ██║███████║██║   ██║   ███████║
+██║███╗██║██╔══╝  ██╔══╝  ██║╚██╗██║██╔══██║██║   ██║   ██╔══██║
+╚███╔███╔╝███████╗███████╗██║ ╚████║██║  ██║██║   ██║   ██║  ██║
+ ╚══╝╚══╝ ╚══════╝╚══════╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝   ╚═╝   ╚═╝  ╚═╝
 
-W E E N A I T H D E V
+👋 Hi, I’m WeenAIthDev
 
 Backend Engineering · AI/ML · DevOps · Automation
 
@@ -15,58 +20,130 @@ Backend Engineering · AI/ML · DevOps · Automation
 
 ⸻
 
-👋 About Me
+🧠 About Me
 
-I build backend systems, APIs, machine learning applications, AI-powered tools, and automation workflows.
+I build backend systems, APIs, AI-powered applications, machine learning projects, and automation workflows.
 
-My focus is on understanding software end-to-end — from Python and API design to databases, machine learning, AI systems, Docker, CI/CD, and deployment.
+My main focus is building practical systems with:
 
-Product Idea
-     ↓
-   Python
-     ↓
-  FastAPI
-     ↓
-PostgreSQL
-     ↓
-  AI / ML
-     ↓
-Automation
-     ↓
- Docker
-     ↓
-  CI / CD
-     ↓
-Deployment
+Python → FastAPI → PostgreSQL → AI/ML → Automation → Docker → CI/CD
+
+I enjoy taking an idea from a prototype and turning it into a working backend system.
 
 Build it. Understand it. Improve it.
 
 ⸻
 
-🚀 What I’m Building
+🛠️ Stack & Tools
 
-┌──────────────────────────────────────────────────────┐
-│                  ENGINEERING LAB                     │
-├──────────────────────────────────────────────────────┤
-│                                                      │
-│  🐍  Python backend systems                          │
-│  ⚡  FastAPI REST APIs                               │
-│  🐘  PostgreSQL databases                            │
-│  🤖  AI-powered applications                         │
-│  🧠  Machine learning systems                        │
-│  ⚙️  Automation workflows                            │
-│  🐳  Dockerized applications                         │
-│  🔄  CI/CD pipelines                                 │
-│  🌐  Deployment & infrastructure                     │
-│  🌱  Open-source contributions                       │
-│                                                      │
-└──────────────────────────────────────────────────────┘
+🐍 Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
 ⸻
 
-🧠 Currently Learning
+⚡ Backend
 
-🐍 Backend Engineering
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+
+⸻
+
+🤖 AI / Machine Learning
+
+[Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+⸻
+
+🐳 DevOps
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+⸻
+
+🔧 Tools
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+![Vim](https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white)
+
+![Networking](https://img.shields.io/badge/Networking-4B0082?style=for-the-badge&logo=cisco&logoColor=white)
+
+⸻
+
+🚀 Currently Building
+
+                    PRODUCT IDEA
+                         │
+                         ▼
+                      PYTHON
+                         │
+                         ▼
+                      FASTAPI
+                         │
+                         ▼
+                    POSTGRESQL
+                         │
+                ┌────────┴────────┐
+                ▼                 ▼
+               AI                 ML
+                │                 │
+                └────────┬────────┘
+                         ▼
+                    AUTOMATION
+                         │
+                         ▼
+                       DOCKER
+                         │
+                         ▼
+                       CI/CD
+                         │
+                         ▼
+                    DEPLOYMENT
+
+My current engineering focus is:
+
+* Backend development
+* API development
+* AI integration
+* Machine learning
+* PostgreSQL
+* Automation
+* Docker
+* DevOps
+* Open-source contributions
+
+⸻
+
+📚 Currently Learning
+
+Backend Engineering
 
 * Python
 * FastAPI
@@ -80,19 +157,6 @@ Build it. Understand it. Improve it.
 * Error handling
 * Async programming
 
-🤖 AI & Machine Learning
-
-Machine Learning
-
-* Data preprocessing
-* Feature engineering
-* Model training
-* Model evaluation
-* Scikit-learn pipelines
-* Model persistence
-* Model serving
-* Prediction APIs
-
 AI
 
 * LLM APIs
@@ -104,159 +168,145 @@ AI
 * AI + backend integration
 * AI-powered automation
 
-🐳 DevOps
+Machine Learning
 
-Linux
-  ↓
-Docker
-  ↓
-Docker Compose
-  ↓
-GitHub Actions
-  ↓
-CI/CD
-  ↓
-Deployment
-  ↓
-Logging
-  ↓
-Monitoring
+* Pandas
+* NumPy
+* Data preprocessing
+* Feature engineering
+* Scikit-learn
+* Model training
+* Model evaluation
+* Pipelines
+* Model persistence
+* Model serving
 
-⚙️ Automation
+DevOps
+
+* Linux
+* Docker
+* Docker Compose
+* Git
+* GitHub Actions
+* CI/CD
+* Environment configuration
+* Deployment
+* Logging
+* Monitoring
+
+Automation
 
 * Background jobs
 * Scheduled tasks
 * Webhooks
 * External APIs
 * Workers
-* AI workflows
-* Automated pipelines
+* Automated workflows
+* AI-powered workflows
 
 ⸻
 
-🧪 Featured Projects
+🧪 Projects
 
 📊 Doughnut Chart API
 
 FastAPI · Python · Matplotlib · Cloudinary · REST API
 
-A backend API that converts structured data into dynamically generated doughnut-chart visualizations.
+A backend service that transforms structured data into dynamically generated doughnut-chart visualizations.
 
-This project explores the complete path from data input → backend processing → visualization generation → hosted output → API response.
-
-🔗 Project
-
-Doughnut Chart API
-FastAPI backend for programmatic data visualization
+The goal of the project was to take data-analysis logic and turn it into a reusable backend API.
 
 🏗️ Architecture
 
-                     CLIENT
-                        │
-                        ▼
-                 ┌────────────┐
-                 │  FastAPI   │
-                 │   API      │
-                 └─────┬──────┘
-                       │
-                       ▼
-                ┌─────────────┐
-                │   Request   │
-                │ Validation  │
-                └──────┬──────┘
-                       │
-                       ▼
-                ┌─────────────┐
-                │    Data     │
-                │  Analysis   │
-                └──────┬──────┘
-                       │
-                       ▼
-                ┌─────────────┐
-                │ Matplotlib  │
-                │  Doughnut   │
-                │    Chart    │
-                └──────┬──────┘
-                       │
-                       ▼
-                ┌─────────────┐
-                │ Cloudinary  │
-                │ Image Host  │
-                └──────┬──────┘
-                       │
-                       ▼
-                   IMAGE URL
-                       │
-                       ▼
-                    CLIENT
+Client
+  │
+  ▼
+FastAPI
+  │
+  ▼
+Request Validation
+  │
+  ▼
+Data Processing
+  │
+  ▼
+Aggregation
+  │
+  ▼
+Matplotlib
+  │
+  ▼
+Doughnut Chart
+  │
+  ▼
+Cloudinary
+  │
+  ▼
+Image URL
+  │
+  ▼
+Client
 
-✨ What it does
-
-The API accepts structured data, analyzes/aggregates the values, generates a doughnut chart using Matplotlib, uploads the generated image to Cloudinary, and returns the resulting image information through the API.
-
-🔧 Key Features
+✨ Features
 
 * FastAPI REST endpoints
-* Pydantic request validation
-* Structured input handling
+* Pydantic validation
+* Structured data input
 * Data aggregation
-* Programmatic chart generation
-* Matplotlib doughnut charts
-* Generated image management
+* Dynamic doughnut-chart generation
+* Matplotlib visualization
+* Image generation
 * Cloudinary integration
 * OpenAPI / Swagger documentation
 * Deployed API
-* Backend-driven visualization
 
 📊 Example Dataset
 
-The project was tested using the Superstore dataset.
+The API was tested using the Superstore dataset.
 
-Regional sales were aggregated into:
+Region	Sales
+Central	492,646.91
+East	669,518.73
+South	389,151.46
+West	710,219.68
 
-┌─────────────┬───────────────┐
-│ Region      │ Sales         │
-├─────────────┼───────────────┤
-│ Central     │ 492,646.91    │
-│ East        │ 669,518.73    │
-│ South       │ 389,151.46    │
-│ West        │ 710,219.68    │
-└─────────────┴───────────────┘
+The regional sales values are aggregated and transformed into a doughnut-chart visualization.
 
-These values are then transformed into a visual doughnut chart.
-
-🧠 Engineering Concepts
+🔄 Engineering Flow
 
 HTTP Request
-     ↓
+      ↓
 Pydantic Validation
-     ↓
+      ↓
 Data Processing
-     ↓
-Aggregation
-     ↓
+      ↓
+Business Logic
+      ↓
 Visualization Logic
-     ↓
-Image Generation
-     ↓
+      ↓
+Chart Generation
+      ↓
 Cloudinary Upload
-     ↓
+      ↓
 API Response
 
 📚 What I Practiced
 
-* Designing FastAPI endpoints
+* FastAPI endpoint design
 * Request/response validation
-* Separating application logic
-* Data processing inside APIs
+* Backend architecture
+* Data processing
+* Aggregation
 * Programmatic visualization
-* File/image handling
-* External service integration
+* Image handling
+* External API integration
 * API debugging
 * Deployment
 * OpenAPI documentation
 
-Main lesson: turning a notebook-style data visualization into a reusable backend service.
+🎯 Main Takeaway
+
+Turning data-analysis logic into a reusable backend service.
 
 ⸻
 
@@ -266,11 +316,11 @@ Python · Pandas · NumPy · Scikit-learn · Jupyter
 
 A machine-learning classification project that predicts whether a passenger survived the Titanic disaster.
 
-ML Pipeline
+🧠 ML Pipeline
 
 Raw Dataset
      ↓
-Exploration
+Exploratory Analysis
      ↓
 Data Cleaning
      ↓
@@ -289,6 +339,7 @@ Prediction
 Focus Areas
 
 * Exploratory data analysis
+* Data cleaning
 * Missing-value handling
 * Feature engineering
 * Categorical preprocessing
@@ -297,9 +348,21 @@ Focus Areas
 * Model evaluation
 * Scikit-learn pipelines
 * Model persistence
-* Prediction workflow
+* Prediction
 
-The project provides a foundation for moving from notebook-based ML experimentation toward production ML and FastAPI model-serving APIs.
+Next Engineering Step
+
+The project can evolve from a notebook-based ML project into a production system:
+
+Trained Model
+     ↓
+FastAPI
+     ↓
+Prediction Endpoint
+     ↓
+Docker
+     ↓
+Deployment
 
 ⸻
 
@@ -307,7 +370,7 @@ The project provides a foundation for moving from notebook-based ML experimentat
 
 Python · FastAPI · PostgreSQL · Pydantic · SQLAlchemy
 
-A backend API for managing expense records while practicing real backend and database patterns.
+A backend API for managing expense records while practicing production-style API and database patterns.
 
 Features
 
@@ -368,7 +431,7 @@ OFFSET
 Subqueries
 Aggregations
 
-This project strengthened the SQL and relational-database fundamentals used in backend engineering.
+The project strengthened the database fundamentals required for backend development and data-driven applications.
 
 ⸻
 
@@ -376,7 +439,7 @@ This project strengthened the SQL and relational-database fundamentals used in b
 
 Python · Pandas · NumPy · Matplotlib
 
-Practical data-analysis and visualization work covering:
+Practical data-analysis work covering:
 
 * Data cleaning
 * Missing-value analysis
@@ -389,52 +452,52 @@ Practical data-analysis and visualization work covering:
 * Categorical visualization
 * Business-data analysis
 
-These projects provide the analytical foundation for machine learning and data-driven backend systems.
+These skills provide the analytical foundation for machine learning and AI-powered backend systems.
 
 ⸻
 
 🧩 Engineering Mindset
 
-I approach projects as connected systems, rather than isolated technologies.
+I approach projects as connected systems rather than isolated technologies.
 
-       DATA
-        │
-        ▼
-    DATABASE
-        │
-        ▼
-      API
-        │
-        ▼
- BUSINESS LOGIC
-        │
-     ┌──┴──┐
-     ↓     ↓
-    AI     ML
-     │     │
-     └──┬──┘
-        ↓
-   AUTOMATION
-        │
-        ▼
-     DOCKER
-        │
-        ▼
-      CI/CD
-        │
-        ▼
-    DEPLOYMENT
-        │
-        ▼
- MONITORING / LOGS
+             DATA
+               │
+               ▼
+          DATABASE
+               │
+               ▼
+             API
+               │
+               ▼
+        BUSINESS LOGIC
+               │
+        ┌──────┴──────┐
+        ▼             ▼
+       AI             ML
+        │             │
+        └──────┬──────┘
+               ▼
+          AUTOMATION
+               │
+               ▼
+             DOCKER
+               │
+               ▼
+             CI/CD
+               │
+               ▼
+          DEPLOYMENT
+               │
+               ▼
+       LOGGING / MONITORING
 
 ⸻
 
 🌱 Open Source
 
-I’m developing the ability to work inside existing production codebases.
+I’m developing the ability to work inside existing production codebases and contribute useful changes.
 
-My contribution workflow:
+Contribution Workflow
 
 EXPLORE
    ↓
@@ -454,25 +517,26 @@ IMPROVE
    ↓
 MERGE
 
-I focus on meaningful contributions and understanding the codebase, rather than simply increasing contribution counts.
+My goal is to make meaningful open-source contributions while learning how real-world repositories are structured and maintained.
 
 ⸻
 
 🎯 Long-Term Direction
 
-             BACKEND
-                │
-        ┌───────┴───────┐
-        ↓               ↓
-      AI / ML         DEVOPS
-        │               │
-        └───────┬───────┘
-                ↓
-           AUTOMATION
-                ↓
-       PRODUCTION SYSTEMS
+                BACKEND
+                   │
+          ┌────────┴────────┐
+          ▼                 ▼
+        AI / ML           DEVOPS
+          │                 │
+          └────────┬────────┘
+                   ▼
+              AUTOMATION
+                   │
+                   ▼
+          PRODUCTION SYSTEMS
 
-My goal is to become capable of taking an idea through the complete engineering lifecycle:
+I want to become capable of taking an idea through the complete engineering lifecycle:
 
 Prototype → Backend → Database → AI/ML → Automation → Deployment
 
@@ -493,46 +557,16 @@ Interested in:
 
 ⸻
 
-📡 System Status
+📫 Connect
 
-Python        ████████████████████
-Backend       █████████████████░░░
-SQL           █████████████████░░░
-ML            ██████████████░░░░░░
-AI            █████████████░░░░░░░
-DevOps        ████████████░░░░░░░░
-Automation    ███████████░░░░░░░░░
-Open Source   ██████████░░░░░░░░░░
+GitHub: @WeenAIthDev⁠￼
 
 ⸻
 
 <div align="center">
 
-WEENAIThDEV
-
-■ ■ ■ ■   ■       ■   ■ ■ ■ ■   ■   ■       ■ ■ ■ ■
-■         ■       ■   ■         ■   ■       ■
-■ ■ ■     ■   ■   ■   ■ ■ ■     ■   ■       ■ ■ ■
-■         ■ ■   ■ ■   ■         ■   ■       ■
-■ ■ ■ ■   ■       ■   ■ ■ ■ ■   ■ ■ ■       ■ ■ ■ ■
-
-Backend · AI/ML · DevOps · Automation
-
 Build small. Understand deeply. Improve continuously.
 
 </div>
+```
 
-<!--
-**WeenAIthDev/WeenAIthDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
