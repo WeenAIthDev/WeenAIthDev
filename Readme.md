@@ -418,3 +418,111 @@ Prediction Endpoint
      │
      ▼
 Deployment
+
+💰 Expense Management API
+
+Python · FastAPI · PostgreSQL · Pydantic · SQLAlchemy
+
+A backend API for managing expense records while practicing production-style API and database patterns.
+
+✨ Features
+Create expenses
+Retrieve expenses
+Update expenses
+Delete expenses
+Request validation
+PostgreSQL persistence
+Error handling
+HTTP status codes
+Partial updates
+🏗️ Architecture
+<div align="center"> <pre> Client │ ▼ FastAPI Router │ ▼ Pydantic Schema │ ▼ Business Logic │ ▼ SQLAlchemy │ ▼ PostgreSQL </pre> </div>
+📚 Concepts Practiced
+CRUD APIs
+Database sessions
+Pydantic models
+SQLAlchemy
+PostgreSQL
+HTTP exceptions
+Partial-update schemas
+API design
+Database interaction
+🗄️ Retail Database & SQL Analysis
+
+PostgreSQL · SQL · Data Analysis
+
+A relational database project focused on querying and analyzing retail data.
+
+SQL Concepts
+SELECT
+WHERE
+JOIN
+GROUP BY
+HAVING
+ORDER BY
+LIMIT
+OFFSET
+Subqueries
+Aggregations
+
+The project strengthened the database fundamentals required for backend development and data-driven applications.
+
+📈 Data Analysis & Visualization
+
+Python · Pandas · NumPy · Matplotlib
+
+Practical data-analysis work covering:
+
+Data cleaning
+Missing-value analysis
+GroupBy
+MultiIndex
+Aggregation
+Exploratory data analysis
+Scatter plots
+Pie charts
+Categorical visualization
+Business-data analysis
+
+These skills provide the analytical foundation for machine learning and AI-powered backend systems.
+
+🧩 Engineering Mindset
+
+I approach projects as connected systems rather than isolated technologies.
+
+<div align="center"> <pre> DATA │ ▼ DATABASE │ ▼ API │ ▼ BUSINESS LOGIC │ ┌──────┴──────┐ ▼ ▼ AI ML │ │ └──────┬──────┘ │ ▼ AUTOMATION │ ▼ DOCKER │ ▼ CI/CD │ ▼ DEPLOYMENT │ ▼ LOGGING / MONITORING </pre> </div>
+🌱 Open Source
+
+I'm developing the ability to work inside existing production codebases and contribute useful changes.
+
+Contribution Workflow
+<div align="center"> <pre> EXPLORE │ ▼ UNDERSTAND │ ▼ FIND A USEFUL CHANGE │ ▼ IMPLEMENT │ ▼ TEST │ ▼ OPEN PR │ ▼ REVIEW │ ▼ IMPROVE │ ▼ MERGE </pre> </div>
+
+My goal is to make meaningful open-source contributions while learning how real-world repositories are structured and maintained.
+
+🎯 Long-Term Direction
+<div align="center"> <pre> BACKEND │ ┌────────┴────────┐ ▼ ▼ AI / ML DEVOPS │ │ └────────┬────────┘ │ ▼ AUTOMATION │ ▼ PRODUCTION SYSTEMS </pre> </div>
+
+I want to become capable of taking an idea through the complete engineering lifecycle:
+
+Prototype → Backend → Database → AI/ML → Automation → Deployment
+
+🤝 Collaboration
+
+Interested in:
+
+Backend engineering
+AI / ML applications
+Developer tools
+API development
+Automation
+Data-driven applications
+Open-source projects
+Practical product engineering
+📫 Connect
+
+GitHub: @WeenAIthDev
+
+<div align="center">
+Build small. Understand deeply. Improve continuously.
+</div>
