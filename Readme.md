@@ -2,10 +2,7 @@
 
 <div align="center">
 
-<div align="center">
-
 <pre>
-
 ██╗    ██╗███████╗███████╗███╗   ██╗ █████╗ ██╗████████╗██╗  ██╗
 ██║    ██║██╔════╝██╔════╝████╗  ██║██╔══██╗██║╚══██╔══╝██║  ██║
 ██║ █╗ ██║█████╗  █████╗  ██╔██╗ ██║███████║██║   ██║   ███████║
@@ -19,12 +16,11 @@
 ██║  ██║██╔══╝  ╚██╗ ██╔╝
 ██████╔╝███████╗ ╚████╔╝
 ╚═════╝ ╚══════╝  ╚═══╝
-
 </pre>
 
-<h2>👋 Hi, I'm WeenAIthDev</h2>
+### 👋 Hi, I'm WeenAIthDev
 
-<p><strong>Backend Engineering · AI/ML · DevOps · Automation</strong></p>
+**Backend Engineering · AI/ML · DevOps · Automation**
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
@@ -151,15 +147,15 @@ I enjoy taking an idea from a prototype and turning it into a working backend sy
 
 ### Current Engineering Focus
 
-Backend development
-API development
-AI integration
-Machine learning
-PostgreSQL
-Automation
-Docker
-DevOps
-Open-source contributions
+- Backend development
+- API development
+- AI integration
+- Machine learning
+- PostgreSQL
+- Automation
+- Docker
+- DevOps
+- Open-source contributions
 
 ---
 
@@ -167,64 +163,64 @@ Open-source contributions
 
 ## Backend Engineering
 
-Python
-FastAPI
-REST API design
-Pydantic
-SQLAlchemy
-PostgreSQL
-Database design
-Authentication
-API testing
-Error handling
-Async programming
+- Python
+- FastAPI
+- REST API design
+- Pydantic
+- SQLAlchemy
+- PostgreSQL
+- Database design
+- Authentication
+- API testing
+- Error handling
+- Async programming
 
 ## AI
 
-LLM APIs
-Prompt engineering
-Structured outputs
-RAG
-Embeddings
-Vector search
-AI + backend integration
-AI-powered automation
+- LLM APIs
+- Prompt engineering
+- Structured outputs
+- RAG
+- Embeddings
+- Vector search
+- AI + backend integration
+- AI-powered automation
 
 ## Machine Learning
 
-Pandas
-NumPy
-Data preprocessing
-Feature engineering
-Scikit-learn
-Model training
-Model evaluation
-Pipelines
-Model persistence
-Model serving
+- Pandas
+- NumPy
+- Data preprocessing
+- Feature engineering
+- Scikit-learn
+- Model training
+- Model evaluation
+- Pipelines
+- Model persistence
+- Model serving
 
 ## DevOps
 
-Linux
-Docker
-Docker Compose
-Git
-GitHub Actions
-CI/CD
-Environment configuration
-Deployment
-Logging
-Monitoring
+- Linux
+- Docker
+- Docker Compose
+- Git
+- GitHub Actions
+- CI/CD
+- Environment configuration
+- Deployment
+- Logging
+- Monitoring
 
 ## Automation
 
-Background jobs
-Scheduled tasks
-Webhooks
-External APIs
-Workers
-Automated workflows
-AI-powered workflows
+- Background jobs
+- Scheduled tasks
+- Webhooks
+- External APIs
+- Workers
+- Automated workflows
+- AI-powered workflows
 
 ---
 
@@ -277,16 +273,16 @@ The goal of the project was to take data-analysis logic and turn it into a reusa
 
 ### ✨ Features
 
-FastAPI REST endpoints
-Pydantic validation
-Structured data input
-Data aggregation
-Dynamic doughnut-chart generation
-Matplotlib visualization
-Image generation
-Cloudinary integration
-OpenAPI / Swagger documentation
-Deployed API
+- FastAPI REST endpoints
+- Pydantic validation
+- Structured data input
+- Data aggregation
+- Dynamic doughnut-chart generation
+- Matplotlib visualization
+- Image generation
+- Cloudinary integration
+- OpenAPI / Swagger documentation
+- Deployed API
 
 ### 📊 Example Dataset
 
@@ -334,17 +330,17 @@ API Response
 
 ### 📚 What I Practiced
 
-FastAPI endpoint design
-Request/response validation
-Backend architecture
-Data processing
-Aggregation
-Programmatic visualization
-Image handling
-External API integration
-API debugging
-Deployment
-OpenAPI documentation
+- FastAPI endpoint design
+- Request/response validation
+- Backend architecture
+- Data processing
+- Aggregation
+- Programmatic visualization
+- Image handling
+- External API integration
+- API debugging
+- Deployment
+- OpenAPI documentation
 
 ### 🎯 Main Takeaway
 
@@ -394,25 +390,21 @@ Prediction
 
 ### Focus Areas
 
-Exploratory data analysis
-Data cleaning
-Missing-value handling
-Feature engineering
-Categorical preprocessing
-Train/test splitting
-Model training
-Model evaluation
-Scikit-learn pipelines
-Model persistence
-Prediction
+- Exploratory data analysis
+- Data cleaning
+- Missing-value handling
+- Feature engineering
+- Categorical preprocessing
+- Train/test splitting
+- Model training
+- Model evaluation
+- Scikit-learn pipelines
+- Model persistence
+- Prediction
 
 ### 🚀 Next Engineering Step
 
-The project can evolve from a notebook-based ML project into a production system:
-
-<div align="center">
-
-<pre>
+```text
 Trained Model
      │
      ▼
@@ -426,252 +418,3 @@ Prediction Endpoint
      │
      ▼
 Deployment
-</pre>
-
-</div>
-
----
-
-## 💰 Expense Management API
-
-**Python · FastAPI · PostgreSQL · Pydantic · SQLAlchemy**
-
-A backend API for managing expense records while practicing production-style API and database patterns.
-
-### ✨ Features
-
-Create expenses
-Retrieve expenses
-Update expenses
-Delete expenses
-Request validation
-PostgreSQL persistence
-Error handling
-HTTP status codes
-Partial updates
-
-### 🏗️ Architecture
-
-<div align="center">
-
-<pre>
-Client
-  │
-  ▼
-FastAPI Router
-  │
-  ▼
-Pydantic Schema
-  │
-  ▼
-Business Logic
-  │
-  ▼
-SQLAlchemy
-  │
-  ▼
-PostgreSQL
-</pre>
-
-</div>
-
-### 📚 Concepts Practiced
-
-CRUD APIs
-Database sessions
-Pydantic models
-SQLAlchemy
-PostgreSQL
-HTTP exceptions
-Partial-update schemas
-API design
-Database interaction
-
----
-
-## 🗄️ Retail Database & SQL Analysis
-
-**PostgreSQL · SQL · Data Analysis**
-
-A relational database project focused on querying and analyzing retail data.
-
-### SQL Concepts
-
-```text
-SELECT
-WHERE
-JOIN
-GROUP BY
-HAVING
-ORDER BY
-LIMIT
-OFFSET
-Subqueries
-Aggregations
-```
-
-The project strengthened the database fundamentals required for backend development and data-driven applications.
-
----
-
-## 📈 Data Analysis & Visualization
-
-**Python · Pandas · NumPy · Matplotlib**
-
-Practical data-analysis work covering:
-
-Data cleaning
-Missing-value analysis
-GroupBy
-MultiIndex
-Aggregation
-Exploratory data analysis
-Scatter plots
-Pie charts
-Categorical visualization
-Business-data analysis
-
-These skills provide the analytical foundation for machine learning and AI-powered backend systems.
-
----
-
-# 🧩 Engineering Mindset
-
-I approach projects as **connected systems rather than isolated technologies**.
-
-<div align="center">
-
-<pre>
-             DATA
-               │
-               ▼
-          DATABASE
-               │
-               ▼
-             API
-               │
-               ▼
-        BUSINESS LOGIC
-               │
-        ┌──────┴──────┐
-        ▼             ▼
-       AI             ML
-        │             │
-        └──────┬──────┘
-               │
-               ▼
-          AUTOMATION
-               │
-               ▼
-             DOCKER
-               │
-               ▼
-             CI/CD
-               │
-               ▼
-          DEPLOYMENT
-               │
-               ▼
-       LOGGING / MONITORING
-</pre>
-
-</div>
-
----
-
-# 🌱 Open Source
-
-I'm developing the ability to work inside existing production codebases and contribute useful changes.
-
-## Contribution Workflow
-
-<div align="center">
-
-<pre>
-EXPLORE
-   │
-   ▼
-UNDERSTAND
-   │
-   ▼
-FIND A USEFUL CHANGE
-   │
-   ▼
-IMPLEMENT
-   │
-   ▼
-TEST
-   │
-   ▼
-OPEN PR
-   │
-   ▼
-REVIEW
-   │
-   ▼
-IMPROVE
-   │
-   ▼
-MERGE
-</pre>
-
-</div>
-
-My goal is to make meaningful open-source contributions while learning how real-world repositories are structured and maintained.
-
----
-
-# 🎯 Long-Term Direction
-
-<div align="center">
-
-<pre>
-                BACKEND
-                   │
-          ┌────────┴────────┐
-          ▼                 ▼
-        AI / ML           DEVOPS
-          │                 │
-          └────────┬────────┘
-                   │
-                   ▼
-              AUTOMATION
-                   │
-                   ▼
-          PRODUCTION SYSTEMS
-</pre>
-
-</div>
-
-I want to become capable of taking an idea through the complete engineering lifecycle:
-
-**Prototype → Backend → Database → AI/ML → Automation → Deployment**
-
----
-
-# 🤝 Collaboration
-
-Interested in:
-
-Backend engineering
-AI / ML applications
-Developer tools
-API development
-Automation
-Data-driven applications
-Open-source projects
-Practical product engineering
-
----
-
-# 📫 Connect
-
-**GitHub:** [@WeenAIthDev](https://github.com/WeenAIthDev)
-
----
-
-<div align="center">
-
-### Build small. Understand deeply. Improve continuously.
-
-</div>
