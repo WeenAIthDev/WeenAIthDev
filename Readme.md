@@ -660,9 +660,11 @@ Interested in:
 
 ---
 
-# 📫 Connect
+## 📫 Connect
 
-**Email:** [@WeenAIthDev](weenaithdev@outlook.com)
+**GitHub:** [@WeenAIthDev](https://github.com/WeenAIthDev)
+
+**Email:** [weenaithdev@outlook.com](mailto:weenaithdev@outlook.com)
 
 ---
 
