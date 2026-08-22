@@ -662,7 +662,7 @@ Interested in:
 
 # 📫 Connect
 
-**GitHub:** [@WeenAIthDev](https://github.com/WeenAIthDev) Issues
+**Email:** [@WeenAIthDev](weenaithdev@outlook.com)
 
 ---
 
